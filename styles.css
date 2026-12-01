@@ -1,0 +1,185 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    padding: 15px;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        #10283f,
+        #28577a
+    );
+
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero-section h3 {
+    margin-top: 15px;
+}
+
+.exam-number {
+    color: #ffc107;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.welcome {
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+/* PROFILE PHOTO */
+
+.profile-photo {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+/* SECTION TITLES */
+
+.section-title {
+    font-weight: bold;
+    color: #10283f;
+    margin-bottom: 25px;
+}
+
+/* INFORMATION CARDS */
+
+.info-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+}
+
+.info-card i {
+    font-size: 40px;
+    color: #28577a;
+}
+
+.info-card h4 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.info-card p {
+    color: #555;
+}
+
+/* WEBSITE SECTION */
+
+.website-section {
+    background-color: #e9eff5;
+}
+
+.website-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.website-card:hover {
+    transform: translateY(-8px);
+}
+
+.website-card h3 {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.website-icon {
+    font-size: 45px;
+    color: #28577a;
+}
+
+/* GITHUB */
+
+.github-icon {
+    font-size: 65px;
+    color: #10283f;
+    margin-bottom: 15px;
+}
+
+#github p {
+    color: #555;
+    margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 30px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        text-align: center;
+        padding: 50px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 290px;
+    }
+
+    .info-card {
+        margin-bottom: 10px;
+    }
+
+}
