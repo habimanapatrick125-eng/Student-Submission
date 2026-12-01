@@ -4,8 +4,8 @@ const photo = document.getElementById("myPhoto");
 
 // Store the two photo locations
 const photos = [
-    "images/photo1.jpeg",
-    "images/photo2.jpeg"
+    "images/habimana 1.jpeg",
+    "images/habimana 2.jpeg"
 ];
 
 // Start with the first photo
